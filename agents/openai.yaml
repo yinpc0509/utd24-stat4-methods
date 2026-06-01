@@ -1,0 +1,7 @@
+interface:
+  display_name: "UTD24 Stat4 Methods"
+  short_description: "Research workflow skill for UTD24, Stat4, and hybrid method papers."
+  default_prompt: "Use $utd24-stat4-methods to turn an anchor-paper-based research idea into audited reports, experiment plans, and manuscript-ready artifacts."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,44 @@
+# Local research cases and private artifacts
+DROBSS/
+DROBSS.zip
+
+# Generated reports and scratch examples
+reports/
+examples/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Archives and large local bundles
+*.zip
+*.7z
+*.tar
+*.tar.gz
